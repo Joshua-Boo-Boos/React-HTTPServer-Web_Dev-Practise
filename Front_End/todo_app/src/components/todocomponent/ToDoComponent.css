@@ -1,0 +1,67 @@
+.card {
+  padding: 2em;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+.new-todo-elements {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.new-todo-elements * {
+  margin: 20px;
+}
+
+.list-item-div {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 70px;
+  padding: 40px;
+}
+
+.list-item-div * {
+  margin: 30px;
+}
+
+.due-date-input {
+  text-align: center;
+}
+
+.todo-input {
+  text-align: center;
+}
+
+h1 {
+  text-decoration: underline;
+}
+
+* {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+.clear-all-li:hover {
+  background-color: red;
+}
+
+.add-todo-button:hover {
+  background-color: green;
+}
+
+input:hover {
+  padding: 30px;
+  transition: padding 1s;
+}
+
+.remove-list-item-button:hover {
+  background-color: red;
+}

@@ -1,0 +1,67 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.main-container {
+  padding: 30px;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+.login-details {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-details * {
+  margin: 20px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.all-messages {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 800px;
+}
+
+.chat-messages {
+  resize: none;
+  overflow-y: auto;
+  width: 100%;
+  height: 300px; /* Increased height */
+  min-height: 300px; /* Ensures minimum height */
+  margin: 40px 0px;
+  padding: 20px; /* Adds some padding inside the textarea */
+  font-size: 16px; /* Increases text size for better readability */
+  text-align: left; /* Ensures text stays at left-most point */
+  box-sizing: border-box; /* Includes padding in the element's total width and height */
+}
+
+.input-submit {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center; 
+}
+
+.input-submit * {
+  margin: 0 20px;
+}
+
+.username-chat, .password-chat {
+  width: 30%;
+  height: auto;
+}
